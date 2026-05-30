@@ -1,0 +1,11 @@
+# AI Workspace Agent Suite — Python dependencies
+# Install:  uv pip install -r requirements.txt
+#
+# Note: the workspace-cli tool is installed SEPARATELY from the MCP repo via
+#   uv tool install .   (see SETUP.md). It is not a pip package.
+
+langgraph>=0.2.0
+langchain-openai>=0.2.0
+langchain-core>=0.3.0
+langchain-mcp-adapters>=0.1.0
+workspace-mcp>=1.0.0

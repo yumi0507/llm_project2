@@ -1,0 +1,16 @@
+# Secrets — never commit
+.env
+
+# Python virtual env & caches
+.venv/
+__pycache__/
+*.pyc
+
+# Cloned MCP server repo (installed separately via uv tool install)
+google_workspace_mcp/
+
+# Assignment spec PDFs (instructor materials — not for the public repo)
+requirement/
+
+# Local logs
+*.log
